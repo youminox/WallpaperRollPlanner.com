@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --surface-alt: #f2eee6;
+  --ink: #171a1c;
+  --ink-muted: #52595f;
+  --brand: #1b3b36;
+  --brand-hover: #112824;
+  --accent: #c55d2d;
+  --accent-soft: #fdf2ec;
+  --border: #e5dfd3;
+}
+
+html {
+  scroll-behavior: auto;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+.reveal-up {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.prose th {
+  background-color: var(--surface-alt);
+  color: var(--ink);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.prose td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
