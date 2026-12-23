@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN } from "@/lib/site";
+import { CLUSTERS, SITE_DOMAIN } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -83,8 +83,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[#e5dfd3] pt-6 text-xs text-[#52595f] sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Owned by {LEGAL_OWNER.name} (
-            {LEGAL_OWNER.location})
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#1b3b36] underline decoration-[#c55d2d]/60 underline-offset-4 hover:text-[#112824]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.
